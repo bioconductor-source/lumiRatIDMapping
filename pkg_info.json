@@ -1,0 +1,8 @@
+{
+  "filename": "lumiRatIDMapping_1.10.0.tar.gz",
+  "maintainer": "Gilbert Feng <g-feng@northwestern.edu>",
+  "package": "lumiRatIDMapping",
+  "source_ver": "src/contrib/lumiRatIDMapping_1.10.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/lumiRatIDMapping_1.10.0.tar.gz",
+  "version": "1.10.0"
+}
